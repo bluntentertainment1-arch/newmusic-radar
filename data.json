@@ -1,895 +1,280 @@
 {
- "releases": [],
- "seen": [],
- "charts": {
-  "United Kingdom": [
-   {
-    "title": "Last Christmas (Single Version)",
-    "artist": "Wham!",
-    "movement": "Same"
-   },
-   {
-    "title": "Merry Christmas Everyone",
-    "artist": "Shakin' Stevens",
-    "movement": "Same"
-   },
-   {
-    "title": "Babydoll",
-    "artist": "Jamie Miller",
-    "movement": "Same"
-   },
-   {
-    "title": "Step into Christmas",
-    "artist": "Elton John",
-    "movement": "Same"
-   },
-   {
-    "title": "Fairytale of New York (feat. Kirsty MacColl)",
-    "artist": "The Pogues",
-    "movement": "Same"
-   },
-   {
-    "title": "All I Want for Christmas Is You",
-    "artist": "Mariah Carey",
-    "movement": "Same"
-   },
-   {
-    "title": "Underneath the Tree",
-    "artist": "Kelly Clarkson",
-    "movement": "Same"
-   },
-   {
-    "title": "One More Sleep",
-    "artist": "Leona Lewis",
-    "movement": "Same"
-   },
-   {
-    "title": "Santa Tell Me",
-    "artist": "Ariana Grande",
-    "movement": "Same"
-   },
-   {
-    "title": "Stop The Wedding!",
-    "artist": "Ashe",
-    "movement": "Same"
-   },
-   {
-    "title": "It's Beginning To Look a Lot Like Christmas",
-    "artist": "Michael Bublé",
-    "movement": "Same"
-   },
-   {
-    "title": "It's the Most Wonderful Time of the Year",
-    "artist": "Andy Williams",
-    "movement": "Same"
-   },
-   {
-    "title": "Flower In A Hurricane",
-    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-    "movement": "Same"
-   },
-   {
-    "title": "Do They Know It's Christmas? (1984 Version)",
-    "artist": "Band Aid",
-    "movement": "Same"
-   },
-   {
-    "title": "Driving Home for Christmas",
-    "artist": "Chris Rea",
-    "movement": "Same"
-   },
-   {
-    "title": "Merry Christmas",
-    "artist": "Ed Sheeran & Elton John",
-    "movement": "Same"
-   },
-   {
-    "title": "Rein Me In",
-    "artist": "Sam Fender & Olivia Dean",
-    "movement": "Same"
-   },
-   {
-    "title": "Man I Need",
-    "artist": "Olivia Dean",
-    "movement": "Same"
-   },
-   {
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "movement": "Same"
-   },
-   {
-    "title": "Merry Xmas Everybody",
-    "artist": "Slade",
-    "movement": "Same"
-   },
-   {
-    "title": "Housewife",
-    "artist": "Tate McRae",
-    "movement": "Same"
-   },
-   {
-    "title": "Movin' To The Sun",
-    "artist": "HUGEL, Imael Angel & Ultra Naté",
-    "movement": "Same"
-   },
-   {
-    "title": "Mistletoe",
-    "artist": "Justin Bieber",
-    "movement": "Same"
-   },
-   {
-    "title": "Snowman",
-    "artist": "Sia",
-    "movement": "Same"
-   },
-   {
-    "title": "Sleigh Ride",
-    "artist": "The Ronettes",
-    "movement": "Same"
-   }
-  ],
-  "Australia": [
-   {
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "movement": "Same"
-   },
-   {
-    "title": "Man I Need",
-    "artist": "Olivia Dean",
-    "movement": "Same"
-   },
-   {
-    "title": "All I Want for Christmas Is You",
-    "artist": "Mariah Carey",
-    "movement": "Same"
-   },
-   {
-    "title": "Housewife",
-    "artist": "Tate McRae",
-    "movement": "Same"
-   },
-   {
-    "title": "Flower In A Hurricane",
-    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-    "movement": "Same"
-   },
-   {
-    "title": "Stop The Wedding!",
-    "artist": "Ashe",
-    "movement": "Same"
-   },
-   {
-    "title": "American Girls",
-    "artist": "Harry Styles",
-    "movement": "Same"
-   },
-   {
-    "title": "Rein Me In",
-    "artist": "Sam Fender & Olivia Dean",
-    "movement": "Same"
-   },
-   {
-    "title": "Boston",
-    "artist": "STELLA LEFTY",
-    "movement": "Same"
-   },
-   {
-    "title": "stupid song",
-    "artist": "Olivia Rodrigo",
-    "movement": "Same"
-   },
-   {
-    "title": "So Easy (To Fall In Love)",
-    "artist": "Olivia Dean",
-    "movement": "Same"
-   },
-   {
-    "title": "Ordinary",
-    "artist": "Alex Warren",
-    "movement": "Same"
-   },
-   {
-    "title": "Babydoll",
-    "artist": "Jamie Miller",
-    "movement": "Same"
-   },
-   {
-    "title": "the cure",
-    "artist": "Olivia Rodrigo",
-    "movement": "Same"
-   },
-   {
-    "title": "Movin' To The Sun",
-    "artist": "HUGEL, Imael Angel & Ultra Naté",
-    "movement": "Same"
-   },
-   {
-    "title": "Jingle Bell Rock",
-    "artist": "Bobby Helms",
-    "movement": "Same"
-   },
-   {
-    "title": "Coming Up Roses",
-    "artist": "Harry Styles",
-    "movement": "Same"
-   },
-   {
-    "title": "Nicole Kidman",
-    "artist": "ADÉLA",
-    "movement": "Same"
-   },
-   {
-    "title": "Patient Zero",
-    "artist": "Taylor Swift",
-    "movement": "Same"
-   },
-   {
-    "title": "Mr. Brightside",
-    "artist": "The Killers",
-    "movement": "Same"
-   },
-   {
-    "title": "12 to 12",
-    "artist": "sombr",
-    "movement": "Same"
-   },
-   {
-    "title": "Sign of the Times",
-    "artist": "Harry Styles",
-    "movement": "Same"
-   },
-   {
-    "title": "A Bar Song (Tipsy)",
-    "artist": "Shaboozey",
-    "movement": "Same"
-   },
-   {
-    "title": "As It Was",
-    "artist": "Harry Styles",
-    "movement": "Same"
-   },
-   {
-    "title": "Watermelon Sugar",
-    "artist": "Harry Styles",
-    "movement": "Same"
-   }
-  ],
-  "Canada": [
-   {
-    "title": "All I Want for Christmas Is You",
-    "artist": "Mariah Carey",
-    "movement": ""
-   },
-   {
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "movement": ""
-   },
-   {
-    "title": "Luxury",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Flower In A Hurricane",
-    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-    "movement": ""
-   },
-   {
-    "title": "Housewife",
-    "artist": "Tate McRae",
-    "movement": ""
-   },
-   {
-    "title": "Louie V (feat. Gurlez Akhtar)",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Last Christmas (Single Version)",
-    "artist": "Wham!",
-    "movement": ""
-   },
-   {
-    "title": "It's Beginning To Look a Lot Like Christmas",
-    "artist": "Michael Bublé",
-    "movement": ""
-   },
-   {
-    "title": "Brownie",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Baba Marley",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Lies (feat. Lana Del Rey)",
-    "artist": "Zach Bryan & Lana Del Rey",
-    "movement": ""
-   },
-   {
-    "title": "Janice STFU",
-    "artist": "Drake",
-    "movement": ""
-   },
-   {
-    "title": "Ghost",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Snowman",
-    "artist": "Sia",
-    "movement": ""
-   },
-   {
-    "title": "LOA",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Pull Up",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Underneath the Tree",
-    "artist": "Kelly Clarkson",
-    "movement": ""
-   },
-   {
-    "title": "Last Thing You Need",
-    "artist": "Morgan Wallen",
-    "movement": ""
-   },
-   {
-    "title": "Jingle Bell Rock",
-    "artist": "Bobby Helms",
-    "movement": ""
-   },
-   {
-    "title": "G-Star",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Customs",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": ""
-   },
-   {
-    "title": "Rockin' Around the Christmas Tree (Single)",
-    "artist": "Brenda Lee",
-    "movement": ""
-   },
-   {
-    "title": "Been By Now",
-    "artist": "Morgan Wallen",
-    "movement": ""
-   },
-   {
-    "title": "Sleigh Ride",
-    "artist": "The Ronettes",
-    "movement": ""
-   },
-   {
-    "title": "It's the Most Wonderful Time of the Year",
-    "artist": "Andy Williams",
-    "movement": ""
-   }
-  ],
-  "India": [
-   {
-    "title": "Luxury",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "Ashke",
-    "artist": "Karan Aujla & MXRCI",
-    "movement": "Same"
-   },
-   {
-    "title": "Louie V (feat. Gurlez Akhtar)",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "Brownie",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "Baba Marley",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "Ghost",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "Veezha Veera (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
-    "artist": "Sai Abhyankkar, Tippu & Arun Srinivasan",
-    "movement": "Same"
-   },
-   {
-    "title": "Pull Up",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "Dilruba Dilnasheen",
-    "artist": "Rito Riba & Siddhant Kaushal",
-    "movement": "Same"
-   },
-   {
-    "title": "LOA",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "G-Star",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "On Top",
-    "artist": "Karan Aujla",
-    "movement": "Same"
-   },
-   {
-    "title": "Gehra Hua",
-    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
-    "movement": "Same"
-   },
-   {
-    "title": "Antidote",
-    "artist": "Karan Aujla",
-    "movement": "Same"
-   },
-   {
-    "title": "FA FA FA (From \"O.M: Operation Mole\")",
-    "artist": "Sai Abhyankkar & Thamizh Aadhavan",
-    "movement": "Same"
-   },
-   {
-    "title": "Straight Up",
-    "artist": "Karan Aujla & MXRCI",
-    "movement": "Same"
-   },
-   {
-    "title": "Tu Mil Jaaye (From \"KING\")",
-    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
-    "movement": "Same"
-   },
-   {
-    "title": "Customs",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "Perfume (feat. Sargi Maan)",
-    "artist": "Cheema Y & Gur Sidhu",
-    "movement": "Same"
-   },
-   {
-    "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-    "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-    "movement": "Same"
-   },
-   {
-    "title": "For A Reason",
-    "artist": "Karan Aujla & Ikky",
-    "movement": "Same"
-   },
-   {
-    "title": "Arz Kiya Hai  Coke Studio Bharat",
-    "artist": "Anuv Jain",
-    "movement": "Same"
-   },
-   {
-    "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
-    "artist": "Sai Abhyankkar & Rokesh",
-    "movement": "Same"
-   },
-   {
-    "title": "I Really Do...",
-    "artist": "Karan Aujla & Ikky",
-    "movement": "Same"
-   },
-   {
-    "title": "KALYANI (Remix)",
-    "artist": "ARJN, KDS, FIFTY4 & Shreya Ghoshal",
-    "movement": "Same"
-   }
-  ],
-  "Nigeria": [
-   {
-    "title": "If You Like",
-    "artist": "BNXN",
-    "movement": ""
-   },
-   {
-    "title": "Forgiveness",
-    "artist": "Asake",
-    "movement": ""
-   },
-   {
-    "title": "WHY LOVE",
-    "artist": "Asake",
-    "movement": ""
-   },
-   {
-    "title": "Jaiye (feat. FOLA)",
-    "artist": "Olamide",
-    "movement": ""
-   },
-   {
-    "title": "Oh My (feat. BNXN)",
-    "artist": "Kidd Carder",
-    "movement": ""
-   },
-   {
-    "title": "GTA",
-    "artist": "Seyi Vibez",
-    "movement": ""
-   },
-   {
-    "title": "Eja Meja (feat. Asake)",
-    "artist": "BNXN",
-    "movement": ""
-   },
-   {
-    "title": "Back 2 U",
-    "artist": "Seyi Vibez",
-    "movement": ""
-   },
-   {
-    "title": "INFERNO",
-    "artist": "Peruzzi, Zlatan & Shoday",
-    "movement": ""
-   },
-   {
-    "title": "IKEBE 3000",
-    "artist": "Blaqbonez & Asake",
-    "movement": ""
-   },
-   {
-    "title": "Online",
-    "artist": "BNXN",
-    "movement": ""
-   },
-   {
-    "title": "Loner (feat. Kizz Daniel)",
-    "artist": "Zinoleesky",
-    "movement": ""
-   },
-   {
-    "title": "23",
-    "artist": "Burna Boy",
-    "movement": ""
-   },
-   {
-    "title": "B4 B4",
-    "artist": "Davido, FOLA & Mayorkun",
-    "movement": ""
-   },
-   {
-    "title": "Banku Riddim",
-    "artist": "Zinoleesky",
-    "movement": ""
-   },
-   {
-    "title": "miss u ii (nriri)",
-    "artist": "FOLA",
-    "movement": ""
-   },
-   {
-    "title": "Fast Fast (feat. Adekunle Gold)",
-    "artist": "Zinoleesky",
-    "movement": ""
-   },
-   {
-    "title": "treat u right",
-    "artist": "FOLA & Ayra Starr",
-    "movement": ""
-   },
-   {
-    "title": "attention!",
-    "artist": "FOLA",
-    "movement": ""
-   },
-   {
-    "title": "Omo Ologo",
-    "artist": "Zinoleesky",
-    "movement": ""
-   },
-   {
-    "title": "Pidgin & English",
-    "artist": "BNXN",
-    "movement": ""
-   },
-   {
-    "title": "Activate",
-    "artist": "Zinoleesky",
-    "movement": ""
-   },
-   {
-    "title": "Gratitude",
-    "artist": "Asake",
-    "movement": ""
-   },
-   {
-    "title": "20 10 20",
-    "artist": "Burna Boy",
-    "movement": ""
-   },
-   {
-    "title": "Feel Alright",
-    "artist": "Rema & Wizkid",
-    "movement": ""
-   }
-  ],
-  "South Africa": [
-   {
-    "title": "Nayvee's Prayer",
-    "artist": "DJ Zinhle, Nayvee Womculo & Young Stunna",
-    "movement": ""
-   },
-   {
-    "title": "Ama hem hem (feat. ShaunMusiq)",
-    "artist": "Thatohatsi & Sjava",
-    "movement": ""
-   },
-   {
-    "title": "Remember",
-    "artist": "Tman Xpress & Mellow & Sleazy",
-    "movement": ""
-   },
-   {
-    "title": "Vukani",
-    "artist": "Kabza De Small & Msaki",
-    "movement": ""
-   },
-   {
-    "title": "uMoya 2.0 (feat. Soulful Disciple) [Tycoon Remix]",
-    "artist": "Darque, Atmos Blaq, Zawadi Yamungu & Tycoon",
-    "movement": ""
-   },
-   {
-    "title": "Khanya Njalo",
-    "artist": "Kabza De Small & Zawadi Yamungu",
-    "movement": ""
-   },
-   {
-    "title": "Lomhlaba (feat. Nobuhle)",
-    "artist": "Kabza De Small & De Mthuda",
-    "movement": ""
-   },
-   {
-    "title": "Sorry Batswadi Baka (feat. Sia_TheBee, BeeKayrsa28, Key Tech, Zela Force, Terra Fontain & Tyler ICU)",
-    "artist": "DJ Maphorisa, Xduppy, Focalistic & Optimist Music ZA",
-    "movement": ""
-   },
-   {
-    "title": "Thanda",
-    "artist": "Thatohatsi, Sjava & ShaunMusiq",
-    "movement": ""
-   },
-   {
-    "title": "Amazwi",
-    "artist": "Thatohatsi, Sjava & ShaunMusiq",
-    "movement": ""
-   },
-   {
-    "title": "Angeke (feat. Thatohatsi & Young Stunna)",
-    "artist": "Kabza De Small, T-Man SA & SLY",
-    "movement": ""
-   },
-   {
-    "title": "Life Is Real",
-    "artist": "Dj Johnny By",
-    "movement": ""
-   },
-   {
-    "title": "Asoze Baphinde",
-    "artist": "Thatohatsi, Sjava & ShaunMusiq",
-    "movement": ""
-   },
-   {
-    "title": "Luqale sakudlala (feat. KaMaphanga)",
-    "artist": "G-Jealous",
-    "movement": ""
-   },
-   {
-    "title": "Ingelosi (feat. Malebuli)",
-    "artist": "Skopoloti",
-    "movement": ""
-   },
-   {
-    "title": "Wo Lo (feat. Sino Msolo & Konke)",
-    "artist": "Mihlali The Guy, Dankie Boi, Mr Thela & Cairo CPT",
-    "movement": ""
-   },
-   {
-    "title": "Abantwana Bakho (feat. Thatohatsi, Young Stunna & Nkosazana Daughter)",
-    "artist": "DJ Maphorisa, Xduppy & Kabza De Small",
-    "movement": ""
-   },
-   {
-    "title": "Ungenzani",
-    "artist": "Dlala Thukzin, MK Productions & Blaq Seed",
-    "movement": ""
-   },
-   {
-    "title": "Xigubu (feat. Ag’zo & Djy Mash SA)",
-    "artist": "ShakaMan YKTV, Lowbass Djy & Royal Musiq",
-    "movement": ""
-   },
-   {
-    "title": "H’s On The Table",
-    "artist": "Royal Musiq",
-    "movement": ""
-   },
-   {
-    "title": "Ufunani (feat. Aymos, Kelvin Momo & Jay Sax)",
-    "artist": "Kabza De Small",
-    "movement": ""
-   },
-   {
-    "title": "Ntwana Yam (feat. Dlala Thukzin & Jnr SA)",
-    "artist": "Kabza De Small & Nobuhle",
-    "movement": ""
-   },
-   {
-    "title": "Headlines",
-    "artist": "Drake",
-    "movement": ""
-   },
-   {
-    "title": "Usungikhombisile",
-    "artist": "Nkeshemba",
-    "movement": ""
-   },
-   {
-    "title": "Siyabonga (feat. Dladla Mshunqisi)",
-    "artist": "Thatohatsi, Sjava & ShaunMusiq",
-    "movement": ""
-   }
-  ],
-  "United States": [
-   {
-    "title": "All I Want for Christmas Is You",
-    "artist": "Mariah Carey",
-    "movement": ""
-   },
-   {
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "movement": ""
-   },
-   {
-    "title": "Jingle Bell Rock",
-    "artist": "Bobby Helms",
-    "movement": ""
-   },
-   {
-    "title": "Underneath the Tree",
-    "artist": "Kelly Clarkson",
-    "movement": ""
-   },
-   {
-    "title": "Janice STFU",
-    "artist": "Drake",
-    "movement": ""
-   },
-   {
-    "title": "Last Thing You Need",
-    "artist": "Morgan Wallen",
-    "movement": ""
-   },
-   {
-    "title": "Sleigh Ride",
-    "artist": "The Ronettes",
-    "movement": ""
-   },
-   {
-    "title": "BbY WOW",
-    "artist": "KAROL G, Judeline & rusowsky",
-    "movement": ""
-   },
-   {
-    "title": "In A Minute",
-    "artist": "Lil Baby",
-    "movement": ""
-   },
-   {
-    "title": "Rockin' Around the Christmas Tree (Single)",
-    "artist": "Brenda Lee",
-    "movement": ""
-   },
-   {
-    "title": "Last Christmas (Single Version)",
-    "artist": "Wham!",
-    "movement": ""
-   },
-   {
-    "title": "Freestyle",
-    "artist": "Lil Baby",
-    "movement": ""
-   },
-   {
-    "title": "Been By Now",
-    "artist": "Morgan Wallen",
-    "movement": ""
-   },
-   {
-    "title": "the cure",
-    "artist": "Olivia Rodrigo",
-    "movement": ""
-   },
-   {
-    "title": "Flower In A Hurricane",
-    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
-    "movement": ""
-   },
-   {
-    "title": "WAIT FOR U (feat. Drake & Tems)",
-    "artist": "Future",
-    "movement": ""
-   },
-   {
-    "title": "stupid song",
-    "artist": "Olivia Rodrigo",
-    "movement": ""
-   },
-   {
-    "title": "Housewife",
-    "artist": "Tate McRae",
-    "movement": ""
-   },
-   {
-    "title": "The Christmas Song (Merry Christmas to You)",
-    "artist": "Nat \"King\" Cole",
-    "movement": ""
-   },
-   {
-    "title": "It's the Most Wonderful Time of the Year",
-    "artist": "Andy Williams",
-    "movement": ""
-   },
-   {
-    "title": "LIKE ME (feat. 42 Dugg & Lil Baby)",
-    "artist": "Future",
-    "movement": ""
-   },
-   {
-    "title": "Best I Ever Had",
-    "artist": "Drake",
-    "movement": ""
-   },
-   {
-    "title": "Santa Tell Me",
-    "artist": "Ariana Grande",
-    "movement": ""
-   },
-   {
-    "title": "CENTERSTAGE",
-    "artist": "Don Toliver",
-    "movement": ""
-   },
-   {
-    "title": "Be Her",
-    "artist": "Ella Langley",
-    "movement": ""
-   }
-  ]
- }
+ "releases": [
+  {
+   "artist": "Mjikelo",
+   "title": "Nakusasa",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "South Africa",
+   "source": "https://zamusic.org/mjikelo-nakusasa-ft-siya-ntuli/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Ndu Browns, Nayvee Womculo & Thobani White",
+   "title": "Inyoka",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "South Africa",
+   "source": "https://hiphopza.co.za/ndu-browns-nayvee-womculo-thobani-white-inyoka/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Wargasm",
+   "title": "Right To Remain Violent",
+   "date": "",
+   "status": "Confirmed",
+   "country": "United Kingdom",
+   "source": "https://www.nme.com/news/music/wargasm-announce-second-album-release-new-single-uk-tour-buy-tickets-3977807",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Wargasm",
+   "title": "Violence",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "United Kingdom",
+   "source": "https://www.nme.com/news/music/wargasm-announce-second-album-release-new-single-uk-tour-buy-tickets-3977807",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Yuko Araki",
+   "title": "Mirror Messiah",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "Canada",
+   "source": "https://www.thatericalper.com/2026/12/04/yuko-araki-pushes-noise-to-its-breaking-point-on-new-single-mirror-messiah-ahead-of-v/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Yuko Araki",
+   "title": "V",
+   "date": "2027-01-22",
+   "status": "Confirmed",
+   "country": "Canada",
+   "source": "https://www.thatericalper.com/2026/12/04/yuko-araki-pushes-noise-to-its-breaking-point-on-new-single-mirror-messiah-ahead-of-v/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Justice",
+   "title": "Ambulance Ride",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "United Kingdom",
+   "source": "https://www.nme.com/news/gaming-news/justice-grand-theft-auto-6-score-teaser-tracks-full-tracklist-release-3977790",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Justice",
+   "title": "Speedboat Sunset",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "United Kingdom",
+   "source": "https://www.nme.com/news/gaming-news/justice-grand-theft-auto-6-score-teaser-tracks-full-tracklist-release-3977790",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "X Ambassadors",
+   "title": "Incomplete",
+   "date": "2026-12-18",
+   "status": "Confirmed",
+   "country": "Canada",
+   "source": "https://www.thatericalper.com/2026/12/04/x-ambassadors-explore-loss-unfinished-business-and-learning-to-let-go-on-new-ep-incomplete/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "X Ambassadors",
+   "title": "Incomplete",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "Canada",
+   "source": "https://www.thatericalper.com/2026/12/04/x-ambassadors-explore-loss-unfinished-business-and-learning-to-let-go-on-new-ep-incomplete/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Pink Floyd",
+   "title": "Dogs",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "India",
+   "source": "https://rollingstoneindia.com/pink-floyd-release-early-version-of-dogs-to-mark-50th-anniversary-of-animals-cover-shoot/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "BERRYHUD",
+   "title": "LEGEND",
+   "date": "",
+   "status": "Teased",
+   "country": "Nigeria",
+   "source": "https://www.youtube.com/watch?v=r7vPMABpfjg",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Vinay Kumar & Divya Kumari",
+   "title": "Gaon Barati",
+   "date": "",
+   "status": "Teased",
+   "country": "India",
+   "source": "https://www.youtube.com/watch?v=zTpO2qiR1y0",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Thato Saul",
+   "title": "BODESE",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "South Africa",
+   "source": "https://sahiphopmag.co.za/2026/12/thato-saul-expands-his-catalogue-with-new-album-bodese/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Mjikelo",
+   "title": "Sanqoba",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "South Africa",
+   "source": "https://zamusic.org/mjikelo-sanqoba/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "SØREN",
+   "title": "In My Mind",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "South Africa",
+   "source": "https://hiphopza.co.za/soren-in-my-mind/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "WICKED",
+   "title": "No Silent Night",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "Canada",
+   "source": "https://www.thatericalper.com/2026/12/04/wicked-turn-christmas-into-a-rock-n-roll-party-with-new-single-no-silent-night/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Ozzy Osbourne",
+   "title": "Back to the Beginning",
+   "date": "",
+   "status": "Confirmed",
+   "country": "India",
+   "source": "https://rollingstoneindia.com/see-ozzy-osbournes-teary-eyed-stunning-final-mama-im-coming-home/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Spiciedc",
+   "title": "I Know",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "Nigeria",
+   "source": "https://www.youtube.com/watch?v=qQfGGSFvOOQ",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Gab Puglisi",
+   "title": "One World, Three Roads",
+   "date": "",
+   "status": "Teased",
+   "country": "Australia",
+   "source": "https://www.youtube.com/watch?v=pD1Z-qpA-fY",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Loco Nuts",
+   "title": "This Is the Way",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "Canada",
+   "source": "https://www.youtube.com/watch?v=KkY7iEVsXQc",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Touchline",
+   "title": "Untitled",
+   "date": "",
+   "status": "Teased",
+   "country": "South Africa",
+   "source": "https://sahiphopmag.co.za/2026/12/touchline-confirms-2027-album-plans-after-releasing-just-one-song-this-year/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Mjikelo",
+   "title": "Ijuba",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "South Africa",
+   "source": "https://zamusic.org/mjikelo-ijuba/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Rude Kid Venda",
+   "title": "360 (OOTD)",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "South Africa",
+   "source": "https://hiphopza.co.za/rude-kid-venda-360-ootd-feat-vha-lego-rendie-gaga-mpunas-vhadau-germany-vule-c4-makaveli/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Jez Williams",
+   "title": "J.U.M.P.",
+   "date": "2026-12-04",
+   "status": "Confirmed",
+   "country": "Canada",
+   "source": "https://www.thatericalper.com/2026/12/04/doves-jez-williams-finds-his-inner-pogues-on-new-solo-single-j-u-m-p-ahead-of-debut-album-life-of-me-and-you/",
+   "found": "2026-12-04"
+  },
+  {
+   "artist": "Jez Williams",
+   "title": "Life Of Me And You",
+   "date": "",
+   "status": "Teased",
+   "country": "Canada",
+   "source": "https://www.thatericalper.com/2026/12/04/doves-jez-williams-finds-his-inner-pogues-on-new-solo-single-j-u-m-p-ahead-of-debut-album-life-of-me-and-you/",
+   "found": "2026-12-04"
+  }
+ ],
+ "seen": [
+  "https://notjustok.com/songs/bj-sam-woy-wu-rafet/",
+  "https://sahiphopmag.co.za/2026/12/michael-tuohy-marks-birthday-with-new-platform-for-producers-beatmakers/",
+  "https://zamusic.org/mjikelo-nakusasa-ft-siya-ntuli/",
+  "https://hiphopza.co.za/ndu-browns-nayvee-womculo-thobani-white-inyoka/",
+  "https://www.nme.com/news/music/wargasm-announce-second-album-release-new-single-uk-tour-buy-tickets-3977807",
+  "https://www.billboard.com/music/music-news/don-toliver-slayyyter-lisa-blackpink-best-new-music-poll-1236395532/",
+  "https://musicfeeds.com.au/news/black-label-society-announce-first-australian-tour-in-12-years-with-zakk-sabbath/",
+  "https://www.thatericalper.com/2026/12/04/yuko-araki-pushes-noise-to-its-breaking-point-on-new-single-mirror-messiah-ahead-of-v/",
+  "https://rollingstoneindia.com/danish-sood-arjun-kanungo-arslan-nizami-new-songs/",
+  "https://www.youtube.com/watch?v=u1rbMT9RRNk",
+  "https://www.nme.com/news/gaming-news/justice-grand-theft-auto-6-score-teaser-tracks-full-tracklist-release-3977790",
+  "https://musicfeeds.com.au/news/rb-icons-en-vogue-announce-2027-australian-tour-celebrating-funky-divas-ev3/",
+  "https://www.thatericalper.com/2026/12/04/x-ambassadors-explore-loss-unfinished-business-and-learning-to-let-go-on-new-ep-incomplete/",
+  "https://rollingstoneindia.com/pink-floyd-release-early-version-of-dogs-to-mark-50th-anniversary-of-animals-cover-shoot/",
+  "https://www.youtube.com/watch?v=r7vPMABpfjg",
+  "https://www.youtube.com/watch?v=UMhia2qn4rw",
+  "https://www.youtube.com/watch?v=RsG74auvCUM",
+  "https://www.youtube.com/watch?v=bg9DqieYogw",
+  "https://www.youtube.com/watch?v=rE97VIyL2Lk",
+  "https://www.youtube.com/watch?v=nFMFLXOF2gY",
+  "https://www.youtube.com/watch?v=zTpO2qiR1y0",
+  "https://sahiphopmag.co.za/2026/12/thato-saul-expands-his-catalogue-with-new-album-bodese/",
+  "https://zamusic.org/mjikelo-sanqoba/",
+  "https://hiphopza.co.za/soren-in-my-mind/",
+  "https://musicfeeds.com.au/news/tonight-alive-announce-farewell-final-australian-tour-for-2027/",
+  "https://www.thatericalper.com/2026/12/04/wicked-turn-christmas-into-a-rock-n-roll-party-with-new-single-no-silent-night/",
+  "https://rollingstoneindia.com/see-ozzy-osbournes-teary-eyed-stunning-final-mama-im-coming-home/",
+  "https://www.youtube.com/watch?v=qQfGGSFvOOQ",
+  "https://www.youtube.com/watch?v=lGuMcO0lyqo",
+  "https://www.youtube.com/watch?v=mGWIfvKNGcw",
+  "https://www.youtube.com/watch?v=mlUxGQW7544",
+  "https://www.youtube.com/watch?v=pD1Z-qpA-fY",
+  "https://www.youtube.com/watch?v=KkY7iEVsXQc",
+  "https://www.youtube.com/watch?v=RXNoje0mAg4",
+  "https://sahiphopmag.co.za/2026/12/touchline-confirms-2027-album-plans-after-releasing-just-one-song-this-year/",
+  "https://zamusic.org/mjikelo-ijuba/",
+  "https://hiphopza.co.za/rude-kid-venda-360-ootd-feat-vha-lego-rendie-gaga-mpunas-vhadau-germany-vule-c4-makaveli/",
+  "https://musicfeeds.com.au/news/bassinthegrass-drops-huge-2027-lineup-ft-violent-soho-the-veronicas-more/",
+  "https://www.thatericalper.com/2026/12/04/doves-jez-williams-finds-his-inner-pogues-on-new-solo-single-j-u-m-p-ahead-of-debut-album-life-of-me-and-you/",
+  "https://rollingstoneindia.com/reble-interview-25-in-26-ep-new-music/"
+ ]
 }
