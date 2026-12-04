@@ -1,0 +1,514 @@
+{
+ "releases": [],
+ "seen": [],
+ "charts": {
+  "United Kingdom": [
+   {
+    "title": "Last Christmas (Single Version)",
+    "artist": "Wham!",
+    "movement": ""
+   },
+   {
+    "title": "Merry Christmas Everyone",
+    "artist": "Shakin' Stevens",
+    "movement": ""
+   },
+   {
+    "title": "Babydoll",
+    "artist": "Jamie Miller",
+    "movement": ""
+   },
+   {
+    "title": "Step into Christmas",
+    "artist": "Elton John",
+    "movement": ""
+   },
+   {
+    "title": "Fairytale of New York (feat. Kirsty MacColl)",
+    "artist": "The Pogues",
+    "movement": ""
+   },
+   {
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "movement": ""
+   },
+   {
+    "title": "Underneath the Tree",
+    "artist": "Kelly Clarkson",
+    "movement": ""
+   },
+   {
+    "title": "One More Sleep",
+    "artist": "Leona Lewis",
+    "movement": ""
+   },
+   {
+    "title": "Santa Tell Me",
+    "artist": "Ariana Grande",
+    "movement": ""
+   },
+   {
+    "title": "Stop The Wedding!",
+    "artist": "Ashe",
+    "movement": ""
+   },
+   {
+    "title": "It's Beginning To Look a Lot Like Christmas",
+    "artist": "Michael Bublé",
+    "movement": ""
+   },
+   {
+    "title": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
+    "movement": ""
+   },
+   {
+    "title": "Flower In A Hurricane",
+    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+    "movement": ""
+   },
+   {
+    "title": "Do They Know It's Christmas? (1984 Version)",
+    "artist": "Band Aid",
+    "movement": ""
+   },
+   {
+    "title": "Driving Home for Christmas",
+    "artist": "Chris Rea",
+    "movement": ""
+   },
+   {
+    "title": "Merry Christmas",
+    "artist": "Ed Sheeran & Elton John",
+    "movement": ""
+   },
+   {
+    "title": "Rein Me In",
+    "artist": "Sam Fender & Olivia Dean",
+    "movement": ""
+   },
+   {
+    "title": "Man I Need",
+    "artist": "Olivia Dean",
+    "movement": ""
+   },
+   {
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "movement": ""
+   },
+   {
+    "title": "Merry Xmas Everybody",
+    "artist": "Slade",
+    "movement": ""
+   },
+   {
+    "title": "Housewife",
+    "artist": "Tate McRae",
+    "movement": ""
+   },
+   {
+    "title": "Movin' To The Sun",
+    "artist": "HUGEL, Imael Angel & Ultra Naté",
+    "movement": ""
+   },
+   {
+    "title": "Mistletoe",
+    "artist": "Justin Bieber",
+    "movement": ""
+   },
+   {
+    "title": "Snowman",
+    "artist": "Sia",
+    "movement": ""
+   },
+   {
+    "title": "Sleigh Ride",
+    "artist": "The Ronettes",
+    "movement": ""
+   }
+  ],
+  "Australia": [
+   {
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "movement": ""
+   },
+   {
+    "title": "Man I Need",
+    "artist": "Olivia Dean",
+    "movement": ""
+   },
+   {
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "movement": ""
+   },
+   {
+    "title": "Housewife",
+    "artist": "Tate McRae",
+    "movement": ""
+   },
+   {
+    "title": "Flower In A Hurricane",
+    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+    "movement": ""
+   },
+   {
+    "title": "Stop The Wedding!",
+    "artist": "Ashe",
+    "movement": ""
+   },
+   {
+    "title": "American Girls",
+    "artist": "Harry Styles",
+    "movement": ""
+   },
+   {
+    "title": "Rein Me In",
+    "artist": "Sam Fender & Olivia Dean",
+    "movement": ""
+   },
+   {
+    "title": "Boston",
+    "artist": "STELLA LEFTY",
+    "movement": ""
+   },
+   {
+    "title": "stupid song",
+    "artist": "Olivia Rodrigo",
+    "movement": ""
+   },
+   {
+    "title": "So Easy (To Fall In Love)",
+    "artist": "Olivia Dean",
+    "movement": ""
+   },
+   {
+    "title": "Ordinary",
+    "artist": "Alex Warren",
+    "movement": ""
+   },
+   {
+    "title": "Babydoll",
+    "artist": "Jamie Miller",
+    "movement": ""
+   },
+   {
+    "title": "the cure",
+    "artist": "Olivia Rodrigo",
+    "movement": ""
+   },
+   {
+    "title": "Movin' To The Sun",
+    "artist": "HUGEL, Imael Angel & Ultra Naté",
+    "movement": ""
+   },
+   {
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "movement": ""
+   },
+   {
+    "title": "Coming Up Roses",
+    "artist": "Harry Styles",
+    "movement": ""
+   },
+   {
+    "title": "Nicole Kidman",
+    "artist": "ADÉLA",
+    "movement": ""
+   },
+   {
+    "title": "Patient Zero",
+    "artist": "Taylor Swift",
+    "movement": ""
+   },
+   {
+    "title": "Mr. Brightside",
+    "artist": "The Killers",
+    "movement": ""
+   },
+   {
+    "title": "12 to 12",
+    "artist": "sombr",
+    "movement": ""
+   },
+   {
+    "title": "Sign of the Times",
+    "artist": "Harry Styles",
+    "movement": ""
+   },
+   {
+    "title": "A Bar Song (Tipsy)",
+    "artist": "Shaboozey",
+    "movement": ""
+   },
+   {
+    "title": "As It Was",
+    "artist": "Harry Styles",
+    "movement": ""
+   },
+   {
+    "title": "Watermelon Sugar",
+    "artist": "Harry Styles",
+    "movement": ""
+   }
+  ],
+  "Canada": [
+   {
+    "title": "All I Want for Christmas Is You",
+    "artist": "Mariah Carey",
+    "movement": ""
+   },
+   {
+    "title": "Choosin' Texas",
+    "artist": "Ella Langley",
+    "movement": ""
+   },
+   {
+    "title": "Luxury",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Flower In A Hurricane",
+    "artist": "Justice, SZA, King Gizzard & The Lizard Wizard & Tame Impala",
+    "movement": ""
+   },
+   {
+    "title": "Housewife",
+    "artist": "Tate McRae",
+    "movement": ""
+   },
+   {
+    "title": "Louie V (feat. Gurlez Akhtar)",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Last Christmas (Single Version)",
+    "artist": "Wham!",
+    "movement": ""
+   },
+   {
+    "title": "It's Beginning To Look a Lot Like Christmas",
+    "artist": "Michael Bublé",
+    "movement": ""
+   },
+   {
+    "title": "Brownie",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Baba Marley",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Lies (feat. Lana Del Rey)",
+    "artist": "Zach Bryan & Lana Del Rey",
+    "movement": ""
+   },
+   {
+    "title": "Janice STFU",
+    "artist": "Drake",
+    "movement": ""
+   },
+   {
+    "title": "Ghost",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Snowman",
+    "artist": "Sia",
+    "movement": ""
+   },
+   {
+    "title": "LOA",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Pull Up",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Underneath the Tree",
+    "artist": "Kelly Clarkson",
+    "movement": ""
+   },
+   {
+    "title": "Last Thing You Need",
+    "artist": "Morgan Wallen",
+    "movement": ""
+   },
+   {
+    "title": "Jingle Bell Rock",
+    "artist": "Bobby Helms",
+    "movement": ""
+   },
+   {
+    "title": "G-Star",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Customs",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Rockin' Around the Christmas Tree (Single)",
+    "artist": "Brenda Lee",
+    "movement": ""
+   },
+   {
+    "title": "Been By Now",
+    "artist": "Morgan Wallen",
+    "movement": ""
+   },
+   {
+    "title": "Sleigh Ride",
+    "artist": "The Ronettes",
+    "movement": ""
+   },
+   {
+    "title": "It's the Most Wonderful Time of the Year",
+    "artist": "Andy Williams",
+    "movement": ""
+   }
+  ],
+  "India": [
+   {
+    "title": "Luxury",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Ashke",
+    "artist": "Karan Aujla & MXRCI",
+    "movement": ""
+   },
+   {
+    "title": "Louie V (feat. Gurlez Akhtar)",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Brownie",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Baba Marley",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Ghost",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Veezha Veera (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
+    "artist": "Sai Abhyankkar, Tippu & Arun Srinivasan",
+    "movement": ""
+   },
+   {
+    "title": "Pull Up",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Dilruba Dilnasheen",
+    "artist": "Rito Riba & Siddhant Kaushal",
+    "movement": ""
+   },
+   {
+    "title": "LOA",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "G-Star",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "On Top",
+    "artist": "Karan Aujla",
+    "movement": ""
+   },
+   {
+    "title": "Gehra Hua",
+    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
+    "movement": ""
+   },
+   {
+    "title": "Antidote",
+    "artist": "Karan Aujla",
+    "movement": ""
+   },
+   {
+    "title": "FA FA FA (From \"O.M: Operation Mole\")",
+    "artist": "Sai Abhyankkar & Thamizh Aadhavan",
+    "movement": ""
+   },
+   {
+    "title": "Straight Up",
+    "artist": "Karan Aujla & MXRCI",
+    "movement": ""
+   },
+   {
+    "title": "Tu Mil Jaaye (From \"KING\")",
+    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
+    "movement": ""
+   },
+   {
+    "title": "Customs",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Perfume (feat. Sargi Maan)",
+    "artist": "Cheema Y & Gur Sidhu",
+    "movement": ""
+   },
+   {
+    "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+    "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+    "movement": ""
+   },
+   {
+    "title": "For A Reason",
+    "artist": "Karan Aujla & Ikky",
+    "movement": ""
+   },
+   {
+    "title": "Arz Kiya Hai  Coke Studio Bharat",
+    "artist": "Anuv Jain",
+    "movement": ""
+   },
+   {
+    "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
+    "artist": "Sai Abhyankkar & Rokesh",
+    "movement": ""
+   },
+   {
+    "title": "I Really Do...",
+    "artist": "Karan Aujla & Ikky",
+    "movement": ""
+   },
+   {
+    "title": "KALYANI (Remix)",
+    "artist": "ARJN, KDS, FIFTY4 & Shreya Ghoshal",
+    "movement": ""
+   }
+  ]
+ }
+}
