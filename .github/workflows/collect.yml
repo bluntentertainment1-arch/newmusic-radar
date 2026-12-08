@@ -34,6 +34,10 @@ jobs:
           CEREBRAS_API_KEY: ${{ secrets.CEREBRAS_API_KEY }}
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           MISTRAL_API_KEY: ${{ secrets.MISTRAL_API_KEY }}
+          # Site settings. All optional: add them as secrets when you have them.
+          CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL }}
+          ADSENSE_CLIENT: ${{ secrets.ADSENSE_CLIENT }}
+          SITE_URL: ${{ secrets.SITE_URL }}
         run: python3 collect.py
 
       - name: Save collected data
