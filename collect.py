@@ -1,4 +1,4 @@
- """NewMusic Radar for GitHub Actions. Runs once, saves data.json, builds site/index.html.
+"""NewMusic Radar for GitHub Actions. Runs once, saves data.json, builds site/index.html.
 
 Three sources of new and upcoming releases:
   1. Gemini with Google Search, about once a day, per country
