@@ -404,12 +404,15 @@ def ask_ai(texts, report):
 
 def ask_ai_search(country):
     """Gemini with Google Search. Returns (items, websites the search actually used)."""
+    names = [n for n in WATCH_SAMPLE.get(country, [])]
+    focus = (f" Pay special attention to artists such as {', '.join(names)}." if names else "")
     prompt = (
         f"Today is {dt.date.today().isoformat()}. Use Google Search to find music releases "
         f"(singles, EPs, albums) coming out in the next 14 days, released in the last 7 "
         f"days, or newly teased, from artists popular in {country}. Look at New Music "
         f"Friday style lists, label and artist announcements, and music blogs and news "
-        f"sites from {country}. Reply with only a JSON array, no other text. Each item has "
+        f"sites from {country}.{focus} Prefer well known and viral artists over unknown ones. "
+        "Reply with only a JSON array, no other text. Each item has "
         '"artist", "title", "release_date" (YYYY-MM-DD, or "" if not stated), '
         f'{STATE_RULE}, {COUNTRY_RULE} and "source_url" (the web page where you found '
         "it). Include at most 15 items. Never invent anything: leave an item out if you "
@@ -580,6 +583,85 @@ def search_youtube(country, code, key):
                 f"{html.unescape(info['title'])}\n{info.get('description', '')[:400]}")
         videos.append((link, text, posted))
     return videos
+
+
+# --------------------------------------------------------------- watchlist
+
+WATCH_FILE = "artists.txt"
+WATCH = {}          # normalised artist name -> set of countries
+WATCH_RE = None     # finds watchlist names inside post text
+WATCH_SAMPLE = {}   # a few names per country, shown to the search AI
+
+
+def squash(value):
+    return re.sub(r"[^a-z0-9]", "", str(value).lower())
+
+
+def load_watchlist():
+    """Reads artists.txt: [Country] headings, then artist names separated by commas."""
+    global WATCH_RE
+    WATCH.clear()
+    WATCH_SAMPLE.clear()
+    try:
+        with open(WATCH_FILE, encoding="utf-8") as file:
+            lines = file.read().splitlines()
+    except OSError:
+        return 0
+    country, names = None, []
+    for line in lines:
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if line.startswith("[") and line.endswith("]"):
+            country = line[1:-1].strip()
+            continue
+        for name in line.split(","):
+            key = squash(name)
+            if key and country:
+                WATCH.setdefault(key, set()).add(country)
+                if len(WATCH_SAMPLE.setdefault(country, [])) < 25 and name.strip() not in WATCH_SAMPLE[country]:
+                    WATCH_SAMPLE[country].append(name.strip())
+                if len(name.strip()) >= 8 or " " in name.strip():
+                    names.append(name.strip())
+    names = sorted(set(names), key=len, reverse=True)
+    WATCH_RE = re.compile(r"(?<![A-Za-z0-9])(" + "|".join(re.escape(n) for n in names) + r")(?![A-Za-z0-9])",
+                          re.I) if names else None
+    return len(WATCH)
+
+
+def watch_mentions(text):
+    return bool(WATCH_RE and WATCH_RE.search(text))
+
+
+def watch_countries(artist):
+    """The countries of a watchlist artist, or None if the artist is not on the list.
+    Handles credits like 'Burna Boy feat. Tems' by checking each name."""
+    whole = squash(artist)
+    if whole in WATCH:
+        return WATCH[whole]
+    found = set()
+    hit = False
+    for part in re.split(r"\s*(?:,|&|\+|/|\bfeat\.?|\bft\.?|\bfeaturing\b|\bwith\b|\band\b|\bx\b)\s*",
+                         str(artist), flags=re.I):
+        key = squash(part)
+        if key in WATCH:
+            hit = True
+            found |= WATCH[key]
+    return found if hit else None
+
+
+def apply_watch(data, report):
+    """Marks releases by watchlist artists as featured. Fills in a missing country."""
+    featured = 0
+    for r in data["releases"]:
+        countries = watch_countries(r["artist"]) if WATCH else None
+        r["watch"] = True if not WATCH else countries is not None
+        featured += r["watch"]
+        if countries and len(countries) == 1 and r["country"] == "Other":
+            r["country"] = next(iter(countries))
+            r.pop("relabel", None)
+    report.append(f"Watchlist: {len(WATCH)} artists loaded, {featured} of {len(data['releases'])} releases are by featured artists"
+                  if WATCH else f"Watchlist: no {WATCH_FILE} found, every artist is shown")
 
 
 # -------------------------------------------------------------------- data
@@ -807,7 +889,7 @@ def read_posts(data, report):
             continue
         music = is_music_only(site)
         wanted = [(link, text, posted) for link, text, posted in posts if link not in seen
-                  and (music or KEYWORDS.search(text))]
+                  and (music or KEYWORDS.search(text) or watch_mentions(text))]
         blog_queues.append([
             (link, f"Source hint (website from {country}, may be wrong): {text}",
              "Blog", posted) for link, text, posted in wanted[:MAX_PER_SOURCE]])
@@ -909,6 +991,7 @@ def search_discovery(data, report):
 def collect(data):
     report = []
     keys = [p["name"] for p in PROVIDERS if os.environ.get(p["env"], "").strip()]
+    load_watchlist()
     report.append("AI providers with a key: " + (", ".join(keys) or "none"))
     recover_history(data, report)
     report.append(f"Kept from before: {len(data['releases'])} release(s)")
@@ -916,6 +999,7 @@ def collect(data):
     read_posts(data, report)
     relabel_countries(data, report)
     enrich_snippets(data, report)
+    apply_watch(data, report)
     write_summaries(data, report)
 
     # Nothing is dropped just for being unseen: only items that are really old go.
@@ -1046,7 +1130,9 @@ POLICY_DATE = "8 December 2026"
 SITE_NAME = "NewMusic Radar"
 SITE_TAGLINE = "New and upcoming music, tracked across Africa, Europe, the Americas, Asia and Australia"
 CONTACT_EMAIL = os.environ.get("CONTACT_EMAIL", "").strip()
-ADSENSE_CLIENT = os.environ.get("ADSENSE_CLIENT", "").strip()   # like ca-pub-1234567890123456
+ADSENSE_CLIENT = os.environ.get("ADSENSE_CLIENT", "").strip()   # pub-123... or ca-pub-123...
+if ADSENSE_CLIENT.startswith("pub-"):
+    ADSENSE_CLIENT = "ca-" + ADSENSE_CLIENT
 SITE_URL = os.environ.get("SITE_URL", "").strip().rstrip("/")   # like https://name.github.io/repo
 
 
@@ -1121,6 +1207,9 @@ section.group .lede{color:var(--muted);font-size:14px;margin:0 0 12px}
 .card .sum p{margin:0 0 10px}
 details{margin:6px 0 0}summary{cursor:pointer;min-height:40px;display:flex;align-items:center;color:var(--accent);font-weight:650}
 .src{margin:10px 0 0;font-size:13px;color:var(--muted)}
+.toggle{display:flex;align-items:center;gap:10px;min-height:44px;margin:2px 0 0;color:var(--muted);font-size:14px;font-weight:600}
+.toggle input{width:22px;height:22px;accent-color:var(--accent)}
+.star{color:var(--accent);border-color:var(--accent)}
 .empty{color:var(--muted);background:var(--surface);border:1px dashed var(--line);border-radius:var(--r);padding:18px;text-align:center}
 .tiles{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 .tile{display:block;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px;color:var(--text);text-decoration:none}
@@ -1139,13 +1228,18 @@ open.addEventListener('click',()=>setMenu(true));
 menu.querySelector('.scrim').addEventListener('click',()=>setMenu(false));
 menu.querySelector('.close').addEventListener('click',()=>setMenu(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open'))setMenu(false)});
-const box=document.getElementById('q');
+const box=document.getElementById('q'),allBox=document.getElementById('all');
 if(box){
  const apply=()=>{const words=box.value.toLowerCase().split(/\\s+/).filter(Boolean);
-  document.querySelectorAll('.card').forEach(el=>{el.hidden=!words.every(w=>el.dataset.search.includes(w))});
-  document.querySelectorAll('section.group').forEach(g=>{const none=g.querySelectorAll('.card:not([hidden])').length===0;
-   const note=g.querySelector('.empty');if(note){note.hidden=!none;note.textContent=words.length?'No matches in this section.':note.dataset.text}})};
- box.addEventListener('input',apply);apply();
+  const everyone=(allBox&&allBox.checked)||words.length>0||!allBox;
+  document.querySelectorAll('.card').forEach(el=>{
+   el.hidden=!(words.every(w=>el.dataset.search.includes(w))&&(everyone||el.dataset.watch==='1'))});
+  document.querySelectorAll('section.group').forEach(g=>{
+   const n=g.querySelectorAll('.card:not([hidden])').length;
+   const badge=g.querySelector('header .count');if(badge)badge.textContent=n;
+   const note=g.querySelector('.empty');
+   if(note){note.hidden=n>0;note.textContent=words.length?'No matches in this section.':note.dataset.text}})};
+ box.addEventListener('input',apply);if(allBox)allBox.addEventListener('change',apply);apply();
 }
 """
 
@@ -1155,7 +1249,7 @@ LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="
 
 
 def upcoming_count(rows, country):
-    return sum(1 for r in rows if r["country"] == country and r["status"] != OUT)
+    return sum(1 for r in rows if r["country"] == country and r["status"] != OUT and r.get("watch", True))
 
 
 def shell(title, description, body, rows, current="", page="", search=False):
@@ -1168,7 +1262,9 @@ def shell(title, description, body, rows, current="", page="", search=False):
            'crossorigin="anonymous"></script>') if ADSENSE_CLIENT else ""
     canonical = f'<link rel="canonical" href="{esc(SITE_URL)}/{esc(page)}">' if SITE_URL else ""
     searchbox = ('<div class="search"><label class="sr" for="q" style="position:absolute;left:-9999px">Search artists or songs</label>'
-                 '<input id="q" type="search" placeholder="Search artists or songs" autocomplete="off"></div>') if search else ""
+                 '<input id="q" type="search" placeholder="Search artists or songs" autocomplete="off">'
+                 + ('<label class="toggle"><input type="checkbox" id="all">Include other artists (smaller and emerging)</label>' if WATCH else "")
+                 + '</div>') if search else ""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>{esc(title)}</title><meta name="description" content="{esc(description)}">{canonical}
@@ -1204,8 +1300,9 @@ def card(r):
     label = "Date confirmed" if r["status"] == CONFIRMED else r["status"]
     when = f'<time datetime="{esc(r["date"])}">{esc(nice_date(r["date"]))}</time>' if r["date"] else "<span>Date not announced</span>"
     text = f'{r["artist"]} {r["title"]} {r["country"]}'.lower()
-    return (f'<article class="card" data-search="{esc(text)}"><div class="meta">'
-            f'<span class="pill s-{klass}">{esc(label)}</span><span class="pill c">{esc(r["country"])}</span>{when}</div>'
+    star = '<span class="pill star">★ Featured</span>' if (r.get("watch") and WATCH) else ""
+    return (f'<article class="card" data-search="{esc(text)}" data-watch="{1 if r.get("watch", True) else 0}"><div class="meta">'
+            f'<span class="pill s-{klass}">{esc(label)}</span>{star}<span class="pill c">{esc(r["country"])}</span>{when}</div>'
             f'<h3>{esc(r["title"])}</h3><p class="artist">{esc(r["artist"])}</p>'
             f'<div class="sum"><p>{esc(lede)}</p></div>{more}'
             f'<p class="src">Source: <a href="{esc(r["source"])}" rel="noopener noreferrer nofollow" target="_blank">'
@@ -1250,21 +1347,21 @@ def build_site(data, report):
     """Returns {file name: text} for the whole website."""
     rows = data["releases"]
     updated = dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime("%d %b %Y, %H:%M")
-    parts = split_rows(rows)
+    parts = split_rows([r for r in rows if r.get("watch", True)])   # headline numbers: featured artists
     files = {}
 
     tiles = "".join(
         f'<a class="tile" href="{slug(c)}.html"><b>{esc(c if c != "Other" else "Other countries")}</b>'
         f'<span>{upcoming_count(rows, c)} upcoming</span></a>' for c in ALL_COUNTRIES)
     status = "".join(f"<li>{esc(line)}</li>" for line in report)
-    stats = (f'<div class="stats"><div class="stat"><b>{len(parts["upcoming"]) + len(parts["this_friday"])}</b><span>Upcoming</span></div>'
+    stats = (f'<div class="stats"><div class="stat"><b>{len(parts["upcoming"]) + len(parts["this_friday"])}</b><span>Upcoming (featured)</span></div>'
              f'<div class="stat"><b>{len(parts["teasers"])}</b><span>Teasers</span></div>'
              f'<div class="stat"><b>{len(parts["out"])}</b><span>Just released</span></div></div>')
     hero = (f'<div class="hero"><h1>New and upcoming music, worldwide.</h1>'
             f'<p>Releases, teasers and announcements from music blogs and news sites in {len(COUNTRIES)} countries, '
             f'for A&amp;Rs, labels, playlist curators and music lovers. Updated {esc(updated)} (Lagos).</p></div>{stats}')
     body = (hero + f'<section class="group"><header><h2>Browse by country</h2></header><div class="tiles">{tiles}</div></section>'
-            + sections(parts)
+            + sections(split_rows(rows))
             + f'<section class="group"><details><summary>Collector status</summary><ul>{status}</ul></details></section>')
     files["index.html"] = shell(f"{SITE_NAME}: new and upcoming music releases worldwide",
                                 SITE_TAGLINE, body, rows, page="index.html", search=True)
