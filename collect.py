@@ -1186,7 +1186,7 @@ color:var(--text);text-decoration:none;font-weight:600}
 .stat{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:14px}
 .stat b{display:block;font-size:26px;letter-spacing:-.02em}.stat span{color:var(--muted);font-size:13px}
 .search{position:sticky;top:60px;z-index:10;padding:12px 0;background:var(--bg)}
-.search input{width:100%;min-height:50px;padding:0 16px 0 46px;border-radius:14px;border:1px solid var(--line);background:var(--surface)
+.search input[type=search]{width:100%;min-height:50px;padding:0 16px 0 46px;border-radius:14px;border:1px solid var(--line);background:var(--surface)
 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' stroke='%239FAEC7' stroke-width='2' stroke-linecap='round'%3E%3Ccircle cx='9' cy='9' r='6'/%3E%3Cpath d='m14 14 4 4'/%3E%3C/svg%3E") no-repeat 15px center;
 color:var(--text);font:inherit}
 .chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}.chips::-webkit-scrollbar{display:none}
@@ -1228,10 +1228,10 @@ open.addEventListener('click',()=>setMenu(true));
 menu.querySelector('.scrim').addEventListener('click',()=>setMenu(false));
 menu.querySelector('.close').addEventListener('click',()=>setMenu(false));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.classList.contains('open'))setMenu(false)});
-const box=document.getElementById('q'),allBox=document.getElementById('all');
+const box=document.getElementById('q'),featBox=document.getElementById('feat');
 if(box){
  const apply=()=>{const words=box.value.toLowerCase().split(/\\s+/).filter(Boolean);
-  const everyone=(allBox&&allBox.checked)||words.length>0||!allBox;
+  const everyone=!(featBox&&featBox.checked)||words.length>0;
   document.querySelectorAll('.card').forEach(el=>{
    el.hidden=!(words.every(w=>el.dataset.search.includes(w))&&(everyone||el.dataset.watch==='1'))});
   document.querySelectorAll('section.group').forEach(g=>{
@@ -1239,7 +1239,7 @@ if(box){
    const badge=g.querySelector('header .count');if(badge)badge.textContent=n;
    const note=g.querySelector('.empty');
    if(note){note.hidden=n>0;note.textContent=words.length?'No matches in this section.':note.dataset.text}})};
- box.addEventListener('input',apply);if(allBox)allBox.addEventListener('change',apply);apply();
+ box.addEventListener('input',apply);if(featBox)featBox.addEventListener('change',apply);apply();
 }
 """
 
@@ -1249,7 +1249,7 @@ LOGO = ('<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="
 
 
 def upcoming_count(rows, country):
-    return sum(1 for r in rows if r["country"] == country and r["status"] != OUT and r.get("watch", True))
+    return sum(1 for r in rows if r["country"] == country and r["status"] != OUT)
 
 
 def shell(title, description, body, rows, current="", page="", search=False):
@@ -1263,7 +1263,7 @@ def shell(title, description, body, rows, current="", page="", search=False):
     canonical = f'<link rel="canonical" href="{esc(SITE_URL)}/{esc(page)}">' if SITE_URL else ""
     searchbox = ('<div class="search"><label class="sr" for="q" style="position:absolute;left:-9999px">Search artists or songs</label>'
                  '<input id="q" type="search" placeholder="Search artists or songs" autocomplete="off">'
-                 + ('<label class="toggle"><input type="checkbox" id="all">Include other artists (smaller and emerging)</label>' if WATCH else "")
+                 + ('<label class="toggle"><input type="checkbox" id="feat">Show featured artists only</label>' if WATCH else "")
                  + '</div>') if search else ""
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -1319,13 +1319,14 @@ def group(title, lede, items, empty):
 def split_rows(rows):
     today_iso = dt.date.today().isoformat()
     friday = (dt.date.today() + dt.timedelta(days=(4 - dt.date.today().weekday()) % 7)).isoformat()
-    live = sorted([r for r in rows if r["status"] != OUT], key=lambda r: (r["date"] or "9999", r["artist"].lower()))
+    first = lambda r: 0 if r.get("watch") and WATCH else 1     # featured artists first
+    live = sorted([r for r in rows if r["status"] != OUT], key=lambda r: (first(r), r["date"] or "9999", r["artist"].lower()))
     return {
         "friday": friday,
         "this_friday": [r for r in live if r["date"] == friday],
         "upcoming": [r for r in live if r["date"] >= today_iso and r["date"] != friday],
         "teasers": [r for r in live if not r["date"]],
-        "out": sorted([r for r in rows if r["status"] == OUT], key=lambda r: r["date"], reverse=True),
+        "out": sorted([r for r in rows if r["status"] == OUT], key=lambda r: (-first(r), r["date"]), reverse=True),
     }
 
 
@@ -1347,14 +1348,14 @@ def build_site(data, report):
     """Returns {file name: text} for the whole website."""
     rows = data["releases"]
     updated = dt.datetime.now(dt.timezone(dt.timedelta(hours=1))).strftime("%d %b %Y, %H:%M")
-    parts = split_rows([r for r in rows if r.get("watch", True)])   # headline numbers: featured artists
+    parts = split_rows(rows)
     files = {}
 
     tiles = "".join(
         f'<a class="tile" href="{slug(c)}.html"><b>{esc(c if c != "Other" else "Other countries")}</b>'
         f'<span>{upcoming_count(rows, c)} upcoming</span></a>' for c in ALL_COUNTRIES)
     status = "".join(f"<li>{esc(line)}</li>" for line in report)
-    stats = (f'<div class="stats"><div class="stat"><b>{len(parts["upcoming"]) + len(parts["this_friday"])}</b><span>Upcoming (featured)</span></div>'
+    stats = (f'<div class="stats"><div class="stat"><b>{len(parts["upcoming"]) + len(parts["this_friday"])}</b><span>Upcoming</span></div>'
              f'<div class="stat"><b>{len(parts["teasers"])}</b><span>Teasers</span></div>'
              f'<div class="stat"><b>{len(parts["out"])}</b><span>Just released</span></div></div>')
     hero = (f'<div class="hero"><h1>New and upcoming music, worldwide.</h1>'
